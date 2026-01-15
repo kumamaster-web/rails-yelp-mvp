@@ -1,0 +1,5 @@
+<h1>Add a Review for <%= @restaurant.name %></h1>
+
+<%= render "form", restaurant: @restaurant, review: @review %>
+
+<%= link_to "Back to restaurant", restaurant_path(@restaurant), class: "btn btn-secondary mt-3" %>
